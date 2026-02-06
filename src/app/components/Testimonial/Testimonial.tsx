@@ -195,7 +195,7 @@ export default function TestimonialCarousel() {
                 {/* Testimonial Text */}
                 <div className="mb-8 flex-grow">
                   <p className="text-gray-700 text-base sm:text-lg leading-relaxed font-medium italic">
-                    "{testimonial.quote}"
+                    &quot;{testimonial.quote}&quot;
                   </p>
                 </div>
 

@@ -165,7 +165,7 @@ export default function ContactSection() {
               Why <span className="text-[#0092B8]">Digiente</span> Is Different
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              I'm not a bootcamp instructor reading slides. I'm a <strong>working Software Engineer</strong> who codes every single day — and I teach from <strong>real experience</strong>.
+              I&apos;m not a bootcamp instructor reading slides. I&apos;m a <strong>working Software Engineer</strong> who codes every single day — and I teach from <strong>real experience</strong>.
             </p>
           </div>
 
@@ -212,7 +212,7 @@ export default function ContactSection() {
           </h2>
           <p className="text-lg sm:text-xl mb-6 text-purple-100 max-w-3xl mx-auto leading-relaxed">
             Learn <strong>GitHub Copilot, Cursor AI, and ChatGPT</strong> — the exact tools I use at my company every single day to code 3x faster.
-            This isn't theory — this is <strong>real AI-powered development</strong>.
+            This isn&apos;t theory — this is <strong>real AI-powered development</strong>.
           </p>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
             {["GitHub Copilot", "Cursor AI", "ChatGPT for Coding", "AI Debugging", "Code Generation"].map((tool, i) => (

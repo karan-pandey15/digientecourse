@@ -433,7 +433,7 @@ const HomePage: React.FC = () => {
                 Complete Technology Stack
               </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 mb-4 sm:mb-6 px-2">
-                Everything You'll <span className="text-cyan-600">Master</span>
+                Everything You&apos;ll <span className="text-cyan-600">Master</span>
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto px-4">
                 From HTML to deployment, from web apps to mobile apps, from databases to AI tools

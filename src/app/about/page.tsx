@@ -168,8 +168,8 @@ const AboutUs = () => {
             transition={{ duration: 0.7, delay: 0.4 }}
             className="text-xl text-gray-700 max-w-3xl mx-auto mb-8 leading-relaxed"
           >
-            I'm <strong>Karan Pandey</strong>, and I teach React + AI to small batches of 10 students — because I've been exactly where you are.
-            I wasted ₹30,000 on a bootcamp that taught me nothing. Now I'm here to make sure you don't make the same mistake.
+            I&apos;m <strong>Karan Pandey</strong>, and I teach React + AI to small batches of 10 students — because I&apos;ve been exactly where you are.
+            I wasted ₹30,000 on a bootcamp that taught me nothing. Now I&apos;m here to make sure you don&apos;t make the same mistake.
           </motion.p>
 
           {/* Photo */}
@@ -229,7 +229,7 @@ const AboutUs = () => {
             From Fresher to <span className="text-[#0092B8]">Industry Professional</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            I've walked the exact path you're about to walk. Here's my honest story — the good, the bad, and the lessons learned.
+            I&apos;ve walked the exact path you&apos;re about to walk. Here&apos;s my honest story — the good, the bad, and the lessons learned.
           </p>
         </motion.div>
 
@@ -248,7 +248,7 @@ const AboutUs = () => {
             </h3>
             <p>
               I completed my <strong>BCA from Prayagraj University in 2023</strong>. During college, I learned HTML, CSS, JavaScript, and React.
-              I thought I was ready for the industry. Spoiler: I wasn't.
+              I thought I was ready for the industry. Spoiler: I wasn&apos;t.
             </p>
           </motion.div>
 
@@ -265,10 +265,10 @@ const AboutUs = () => {
             </h3>
             <p>
               I moved to Noida and joined <strong>Ducat</strong>. Paid <strong>₹30,000</strong> for a 6-month training program. Spent another{" "}
-              <strong>₹10,000/month on rent, food, and travel</strong> — that's <strong>₹60,000 more</strong>.
+              <strong>₹10,000/month on rent, food, and travel</strong> — that&apos;s <strong>₹60,000 more</strong>.
             </p>
             <p className="mt-3 font-semibold text-red-700">
-              Here's the kicker: they taught me exactly what I already learned in college. Same content. Same outdated projects. I felt cheated.
+              Here&apos;s the kicker: they taught me exactly what I already learned in college. Same content. Same outdated projects. I felt cheated.
             </p>
           </motion.div>
 
@@ -310,7 +310,7 @@ const AboutUs = () => {
             </p>
             <p className="mt-3 font-semibold text-red-700">
               At CETPA, I discovered something shocking: they were selling ₹40,000 bootcamps to freshers with fake job promises — the exact scam I fell for at
-              Ducat. I quit immediately. I couldn't be part of that.
+              Ducat. I quit immediately. I couldn&apos;t be part of that.
             </p>
           </motion.div>
 
@@ -330,11 +330,11 @@ const AboutUs = () => {
               GitHub Copilot, Cursor, and ChatGPT</strong> to build production apps.
             </p>
             <p className="mt-3">
-              And that's when I realized: <strong>I have to share this knowledge</strong>. Freshers are getting scammed by bootcamps every single day.
+              And that&apos;s when I realized: <strong>I have to share this knowledge</strong>. Freshers are getting scammed by bootcamps every single day.
               They deserve better.
             </p>
             <p className="mt-3 text-xl font-bold text-[#0092B8]">
-              That's why Digiente exists — to teach only 10 students at a time, the REAL way, at a price that actually makes sense.
+              That&apos;s why Digiente exists — to teach only 10 students at a time, the REAL way, at a price that actually makes sense.
             </p>
           </motion.div>
         </div>
@@ -419,7 +419,7 @@ const AboutUs = () => {
           >
             <span className="inline-block px-4 py-1 bg-[#0092B8]/10 text-[#0092B8] text-sm font-semibold rounded-full mb-4">Proof</span>
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
-              Don't Just <span className="text-[#0092B8]">Trust My Words</span>
+              Don&apos;t Just <span className="text-[#0092B8]">Trust My Words</span>
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               Here are the actual documents — experience letters, offer letters, joining mails, and certificates. Download and verify yourself.
@@ -533,10 +533,10 @@ const AboutUs = () => {
               teach nothing.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed mb-4">
-              I'm not here to get rich. I'm here because I've been where you are — frustrated, broke, and desperate for real guidance.
+              I&apos;m not here to get rich. I&apos;m here because I&apos;ve been where you are — frustrated, broke, and desperate for real guidance.
             </p>
             <p className="text-lg font-semibold text-black">
-              If you can't afford ₹1,500 right now, message me. We'll figure it out. Education shouldn't be a privilege.
+              If you can&apos;t afford ₹1,500 right now, message me. We&apos;ll figure it out. Education shouldn&apos;t be a privilege.
             </p>
           </motion.div>
         </div>

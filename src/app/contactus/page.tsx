@@ -394,7 +394,7 @@ export default function Contact() {
                   </p>
                 )}
                 <p className="text-xs text-[#637381]">
-                  We'll send class details on WhatsApp
+                  We&apos;ll send class details on WhatsApp
                 </p>
               </div>
 
@@ -448,7 +448,7 @@ export default function Contact() {
         >
           <div className="text-center mb-10">
             <h2 className="text-3xl md:text-4xl font-bold text-[#1C252E] mb-3">
-              What You'll Get
+              What You&apos;ll Get
             </h2>
             <p className="text-lg text-[#637381]">
               Everything you need to become a professional developer
@@ -654,7 +654,7 @@ export default function Contact() {
               <ul className="space-y-3">
                 <li className="flex items-start gap-3 text-[#637381]">
                   <Icon icon="mdi:whatsapp" className="w-5 h-5 text-[#25D366] flex-shrink-0 mt-0.5" />
-                  <span>You'll receive class details on WhatsApp in 5 minutes</span>
+                  <span>You&apos;ll receive class details on WhatsApp in 5 minutes</span>
                 </li>
                 <li className="flex items-start gap-3 text-[#637381]">
                   <Icon icon="mdi:email-outline" className="w-5 h-5 text-[#0092B8] flex-shrink-0 mt-0.5" />
@@ -678,7 +678,7 @@ export default function Contact() {
               onClick={() => setShowSuccessModal(false)}
               className="bg-[#0092B8] hover:bg-[#007A9A] text-white px-8 py-3 rounded-lg font-semibold transition-all duration-200 w-full"
             >
-              Got It - Let's Start Learning!
+              Got It - Let&apos;s Start Learning!
             </button>
           </motion.div>
         </div>

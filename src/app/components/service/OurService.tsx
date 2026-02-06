@@ -257,7 +257,7 @@ const OurService = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            What You'll Learn
+            What You&apos;ll Learn
           </motion.div>
           <motion.h2
             className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 mb-4 sm:mb-6"
@@ -379,7 +379,7 @@ const OurService = () => {
 
                 {/* Details as bullet points */}
                 <div className="bg-gradient-to-br from-gray-50 to-white rounded-xl sm:rounded-2xl p-5 sm:p-6 mb-6 border border-gray-200">
-                  <h4 className="font-bold text-gray-900 mb-4 text-sm sm:text-base">What You'll Master:</h4>
+                  <h4 className="font-bold text-gray-900 mb-4 text-sm sm:text-base">What You&apos;ll Master:</h4>
                   <ul className="text-gray-700 text-xs sm:text-sm space-y-3">
                     {selectedService.details.map((point: string, idx: number) => (
                       <li key={idx} className="flex items-start">

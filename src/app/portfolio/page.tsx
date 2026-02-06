@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from "react";
+import Image from "next/image";
 import { ChevronLeft, ChevronRight, X, ExternalLink } from "lucide-react";
 
 interface AppCard {
@@ -137,9 +138,11 @@ const PortfolioPage = () => {
                     {/* Logo and Title */}
                     <div className="flex items-center gap-4 mb-6">
                       <div className="w-14 h-14 bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl flex items-center justify-center overflow-hidden shadow-md flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
-                        <img
+                        <Image
                           src={card.logo}
                           alt={card.title}
+                          width={56}
+                          height={56}
                           className="w-full h-full object-contain p-2"
                         />
                       </div>
@@ -196,9 +199,11 @@ const PortfolioPage = () => {
                   <div className="relative lg:w-80 flex items-center justify-center p-8 lg:p-6  ">
                     <div className="relative group/img">
                       <div className="absolute inset-0   rounded-3xl group-hover/img:opacity-50 transition-opacity duration-500"></div>
-                      <img
+                      <Image
                         src={card.mockupImages[0]}
                         alt={`${card.title} mockup 1`}
+                        width={240}
+                        height={480}
                         className="relative w-full max-w-[200px] lg:max-w-[240px] h-auto object-contain shadow-2xl cursor-pointer hover:scale-105 transition-all duration-500 rounded-2xl"
                         onClick={() =>
                           openModal(card.mockupImages, 0, card.title)
@@ -253,9 +258,11 @@ const PortfolioPage = () => {
 
             {/* 🖼 Main Image */}
             <div className="flex items-center justify-center w-full h-full py-32 lg:py-40 group">
-              <img
+              <Image
                 src={currentImages[currentImageIndex]}
                 alt={`${currentTitle} - ${currentImageIndex + 1}`}
+                width={800}
+                height={1600}
                 className="max-w-full max-h-full object-contain rounded-2xl shadow-2xl transform transition-all duration-700 group-hover:scale-[1.02] group-hover:brightness-110"
               />
             </div>
@@ -289,9 +296,11 @@ const PortfolioPage = () => {
                       : "border-transparent opacity-70 hover:opacity-100 hover:scale-105"
                       }`}
                   >
-                    <img
+                    <Image
                       src={img}
                       alt={`Thumbnail ${index + 1}`}
+                      width={80}
+                      height={112}
                       className="w-full h-full object-cover rounded-xl"
                     />
                     {index === currentImageIndex && (
